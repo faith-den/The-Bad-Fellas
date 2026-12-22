@@ -1,0 +1,92 @@
+{
+  "config/settings.py": {
+    "sha256": "f7892bdce21a4bb67fa380d7f396f51e82302954eee1009feaab60127cc47061"
+  },
+  "core/bot_class.py": {
+    "sha256": "2599c6aa6f4fd47e0ce96f28ef645842018c6c4497a3a7c1c6cc71b5c244f7e3"
+  },
+  "core/database.py": {
+    "sha256": "06dc08083bcc12bcb1cdd4160b36bfeed6171a25cb397271c8401d17f8c5b56d"
+  },
+  "core/theme.py": {
+    "sha256": "a342990c59c57318f3fb1827aa47616a9859cd4beff4c4d13e00cc14243420cf"
+  },
+  "core/utils.py": {
+    "sha256": "363aba760c52e6d33d37ed6c71d42c108bb7b84ec0713fe7740897b5a23fc9c9"
+  },
+  "systems/blacklist_tickets.py": {
+    "sha256": "ffba2f21a39ca5815754a364971f4223dbd504050eee84de61760675c2f1f6c9"
+  },
+  "systems/complaints.py": {
+    "sha256": "c9cf228f61ef548d37a0d771fc476e14f8227141603b9b43a435442a30bc602a"
+  },
+  "systems/config_manager.py": {
+    "sha256": "e29694b84b5eab8a8b43fabaa2911300af997fc293d2ac34156dd26fae55915c"
+  },
+  "systems/control_commands.py": {
+    "sha256": "c034b904ea180e9bcbe0a4e823e8651f4658ec14eafaac24e59fd2793527028c"
+  },
+  "systems/data_setup.py": {
+    "sha256": "081ccd60341c9bb1c47055437a590b9e6cf8bdc9afaca0962ac13e80d78d54e2"
+  },
+  "systems/db_maintenance.py": {
+    "sha256": "c29ea1320cd655cde2c48efea226bb3cf8c7379a00b5ebc8cc0d8c882c6d90b4"
+  },
+  "systems/error_handler.py": {
+    "sha256": "ac5903d45aca2bf875512a10fc8521c815859ce609e04c8b8d117f3b5b8d1457"
+  },
+  "systems/events_system.py": {
+    "sha256": "7b83aeb1e8b5a122b7b6cacf82d3f98eb25124c7eaec775940df027bcbfeadc1"
+  },
+  "systems/general.py": {
+    "sha256": "1ee1ca8acdb68ba216e088aa9c7f0cf609bacbd2a6e7d04465cf3c415b54be0c"
+  },
+  "systems/informal_extras.py": {
+    "sha256": "255d9e22be637d520abbacf7946168ec72b1574d0ea63aa84fe82ae838838640"
+  },
+  "systems/jailer.py": {
+    "sha256": "4ac949a8db182f69982a43396ec3a401a2e3130827326c417cc9b973f0a59d55"
+  },
+  "systems/lol.py": {
+    "sha256": "7e8fe2f326353b9efbd15a539bc4a6271dd8ff6332e81c69c094b31ba28b557a"
+  },
+  "systems/pov_requests.py": {
+    "sha256": "1511a2bacf58b2595f685c11bf0dcbbfc07fde730bfd491f1d65af5202b8c5ec"
+  },
+  "systems/punishment.py": {
+    "sha256": "72af971843e3fe1b68f9cf6841cde6585796cf313164ecbf37a4f5edf66dbfe3"
+  },
+  "systems/rank_request.py": {
+    "sha256": "13d7386d152cad2db0e1d95ffad012cfab864c9b5ecabbe99cd018de732c4e2d"
+  },
+  "systems/recovery.py": {
+    "sha256": "8acec5bdf2fb49e0cf0c03df53e96ebed26876b344b85e9804223c81d0ae074e"
+  },
+  "systems/registration.py": {
+    "sha256": "2a61b0dde4feedde1950ef69cb51870e6b21bedfd563cf902f41de485e58b836"
+  },
+  "systems/role_request.py": {
+    "sha256": "7a147aea04c35bcdc706ab8ff7056e951dad84ddad2cfebbf4e59c5993fd1feb"
+  },
+  "systems/rp_list.py": {
+    "sha256": "cc1a1524102d77af34571daf5bc6e2604494bf07fa0bfa9b6a126f3f53a71f44"
+  },
+  "systems/rp_proof.py": {
+    "sha256": "ca996b2cef33d5a6a5ff6c471d97d141eb2b6d1d76aa48d6483950d23e32220a"
+  },
+  "systems/security.py": {
+    "sha256": "4b26d1df559c1589e5ae9357971f9a06e5a6cb4402c9be6a016f16281b0f80d4"
+  },
+  "systems/startup.py": {
+    "sha256": "ecb7c279993ceb9b9845a5f296c16b49b75216f5e16dd62c66c97b9d50780d02"
+  },
+  "systems/system_control.py": {
+    "sha256": "25f05093029b7a0d3d86353e38aec033bd0e8ddb28a2219174ce839428239802"
+  },
+  "systems/validation.py": {
+    "sha256": "ca9b2cf1887798903abea895e9750babc83db0c84c5c01f48f551c243169a6c7"
+  },
+  "systems/voice_control.py": {
+    "sha256": "3c47ad2a649a69b4f412b5ac4bf6d0b6be1319297c95797d6fb1b5deac113e2c"
+  }
+}
